@@ -1,4 +1,8 @@
 <title>Mohamed Ashraf</title>
+<link rel="icon" type="image/png" sizes="32x32" href="w/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="w/icon-192.png">
+<link rel="shortcut icon" href="w/favicon.ico">
+<link rel="apple-touch-icon" href="w/apple-touch-icon.png">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -129,6 +133,19 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.1
 :root[dir=rtl] .num b{text-align:right}
 .num b span{font:inherit;color:inherit}
 .num>span{font-size:.9rem;color:var(--mute)}
+
+.me{display:grid;grid-template-columns:minmax(260px,.85fr) 1.15fr;gap:clamp(28px,6vw,90px);align-items:center;position:relative}
+.me-ph{position:relative;width:min(100%,min(440px,62svh));aspect-ratio:1;justify-self:center}
+.me-ph::before{content:"";position:absolute;inset:-7%;border-radius:50%;border:1px solid rgba(255,230,23,.35);animation:spin 40s linear infinite;border-top-color:var(--sun)}
+.me-ph::after{content:"";position:absolute;inset:-16%;border-radius:50%;border:1px dashed rgba(255,255,255,.1);animation:spin 70s linear infinite reverse}
+.me-ph img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;border-radius:50%;box-shadow:0 0 0 6px var(--ink),0 0 0 7px var(--line),0 30px 80px -20px rgba(255,230,23,.25);animation:fl 7s ease-in-out infinite}
+.me-cap{position:absolute;z-index:2;inset-inline-start:50%;bottom:-4%;transform:translateX(-50%);white-space:nowrap;font-size:.78rem;color:var(--paper);background:rgba(10,14,19,.85);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem}
+[dir=rtl] .me-cap{transform:translateX(50%)}
+.me-t .eyebrow{margin-bottom:1.1rem}
+.me-t h2{font-size:clamp(1.8rem,3.8vw,3rem);font-weight:600;margin:1rem 0 1.1rem}
+.me-t p{color:var(--mute);margin:0 0 1rem;font-size:clamp(.98rem,1.25vw,1.12rem);line-height:1.75;max-width:620px}
+.me-t p:first-of-type{color:var(--paper)}
+@media (max-width:900px){.me{grid-template-columns:1fr;gap:26px;text-align:start}.me-ph{width:min(46vw,24svh,200px);justify-self:start}.me-cap{display:none}.me-t h2{margin:.4rem 0 .6rem;font-size:1.5rem}.me-t p{font-size:.9rem;line-height:1.6;margin-bottom:.6rem}}
 .facts{margin-top:1.3rem;display:flex;flex-wrap:wrap;gap:.5rem}
 .facts span{font-size:.84rem;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:.25rem .85rem}
 .marquee{position:absolute;inset-inline:0;bottom:0;border-top:1px solid var(--line);overflow:hidden;white-space:nowrap;direction:ltr;background:var(--ink)}
@@ -339,11 +356,11 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.1
       <a href="#l2" data-p="1" data-i18n="nav_about">About</a>
       <a href="#l3" data-p="2" data-i18n="nav_services">Services</a>
       <a href="#l7" data-p="6" data-i18n="nav_work">Work</a>
-      <a href="#l8" data-p="7" data-i18n="nav_contact">Contact</a>
+      <a href="#l9" data-p="8" data-i18n="nav_contact">Contact</a>
     </nav>
     <div class="nav-tools">
       <button class="lang" id="langBtn" type="button" aria-label="Switch language">العربية</button>
-      <a class="btn primary" href="#l8" data-p="7" data-i18n="nav_cta">Hire me</a>
+      <a class="btn primary" href="#l9" data-p="8" data-i18n="nav_cta">Hire me</a>
     </div>
   </div>
 </header>
@@ -356,7 +373,8 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.1
   <a href="#l5" data-p="4"><span data-i18n="d5">Video editing</span></a>
   <a href="#l6" data-p="5"><span data-i18n="d6">Identity</span></a>
   <a href="#l7" data-p="6"><span data-i18n="d7">Work</span></a>
-  <a href="#l8" data-p="7"><span data-i18n="d8">Contact</span></a>
+  <a href="#l8" data-p="7"><span data-i18n="dme">About me</span></a>
+  <a href="#l9" data-p="8"><span data-i18n="d8">Contact</span></a>
 </nav>
 <div class="bar" id="bar"></div>
 
@@ -373,7 +391,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.1
         <div class="cta-row a" style="--i:3">
           <a class="btn primary" data-wa href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg><span data-i18n="cta_wa">Message on WhatsApp</span></a>
           <a class="btn" data-upwork href="#" target="_blank" rel="noopener"><span data-i18n="cta_up">Hire me on Upwork</span></a>
-          <a class="btn mail" href="#l8" data-p="7"><span data-i18n="cta_mail">Email me</span></a>
+          <a class="btn mail" href="#l9" data-p="8"><span data-i18n="cta_mail">Email me</span></a>
         </div>
       </div>
       <div class="stage a hero-in" style="--i:2" id="stage" aria-label="Selected works, drag to rotate">
@@ -458,7 +476,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.1
       <span class="sv-n a" style="--i:0">03 / 04</span>
       <h2 class="a" style="--i:1" data-i18n="a3h">Video editing</h2>
       <p class="a" style="--i:2" data-i18n="a3p">Reels, ads and YouTube videos cut for pace, with thumbnails that earn the click.</p>
-      <a class="btn a" style="--i:3" href="#l8" data-p="7"><span data-i18n="ask">Ask for a reel</span> →</a>
+      <a class="btn a" style="--i:3" href="#l9" data-p="8"><span data-i18n="ask">Ask for a reel</span> →</a>
     </div>
     <div class="cw">
       <div class="cover">
@@ -518,8 +536,20 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.1
   </div>
 </section>
 
-<!-- 8 contact -->
+<!-- 8 about me -->
 <section class="lvl" id="l8">
+  <div class="wrap me">
+    <div class="me-ph a" style="--i:0"><img src="w/me.webp" alt="Mohamed Ashraf" width="560" height="560"><span class="me-cap" data-i18n="me_cap">Mohamed Ashraf · Graphic designer &amp; video editor</span></div>
+    <div class="me-t">
+      <span class="eyebrow a" style="--i:1" data-i18n="me_eye">About me</span>
+      <p class="a" style="--i:2" data-i18n="me_p1">x</p>
+      <p class="a" style="--i:3" data-i18n="me_p2">x</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9 contact -->
+<section class="lvl" id="l9">
   <div class="wrap">
     <div class="contact a" style="--i:0">
       <span class="eyebrow" data-i18n="ct_eye">Contact</span>
@@ -836,7 +866,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.1
 
   var T = {
     en:{brand:"Mohamed Ashraf",nav_about:"About",nav_services:"Services",nav_work:"Work",nav_contact:"Contact",nav_cta:"Hire me",
-      d1:"Start",d2:"About",d3:"Graphic design",d4:"Social media",d5:"Video editing",d6:"Identity",d7:"Work",d8:"Contact",
+      d1:"Start",d2:"About",d3:"Graphic design",d4:"Social media",d5:"Video editing",d6:"Identity",d7:"Work",d8:"Contact",dme:"About me",me_eye:"About me",me_p1:"I'm Mohamed Ashraf, a graphic designer and video editor with a background in digital media and marketing since 2016. I create brand identities, social media designs and video content, and every piece is built around a clear goal. I've freelanced for international clients on Upwork (638+ hours, $6K+ earned) and for clients from the Gulf region through social media.",me_p2:"I work with Photoshop, Illustrator, Premiere and Canva, and I manage pages and ad campaigns through Meta Business Suite. I value clear briefs, measurable plans and on-time delivery.",me_cap:"Mohamed Ashraf · Graphic designer & video editor",
       status:"Available for freelance work",
       h1:"Graphic design and video that make brands <em>look sharp.</em>",
       lead:"I'm Mohamed Ashraf, a graphic designer and video editor working with clients in Egypt, the Gulf and abroad.",
@@ -856,7 +886,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.1
       ct_eye:"Contact",ct_h:"Have a project in mind? Tell me about it.",ct_p:"Pick whichever is easiest. I usually reply the same day.",
       open:"Open chat",copy:"Copy",copied:"Copied",email:"Email",write:"Write",up_v:"Rising Talent, 638+ hours",up_btn:"View profile"},
     ar:{brand:"محمد أشرف",nav_about:"نبذة",nav_services:"الخدمات",nav_work:"الأعمال",nav_contact:"تواصل",nav_cta:"وظّفني",
-      d1:"البداية",d2:"نبذة",d3:"التصميم الجرافيكي",d4:"السوشيال ميديا",d5:"مونتاج الفيديو",d6:"الهوية",d7:"الأعمال",d8:"تواصل",
+      d1:"البداية",d2:"نبذة",d3:"التصميم الجرافيكي",d4:"السوشيال ميديا",d5:"مونتاج الفيديو",d6:"الهوية",d7:"الأعمال",d8:"تواصل",dme:"عني",me_eye:"عني",me_p1:"أنا محمد أشرف، مصمم جرافيك ومحرر فيديو، وخلفيتي في الإعلام الرقمي والتسويق منذ 2016. أصمّم هويات بصرية وتصميمات سوشيال ميديا ومحتوى فيديو، وكل عمل أبنيه حول هدف واضح. اشتغلت كفريلانسر مع عملاء دوليين على Upwork (أكثر من 638 ساعة، وأرباح تتجاوز 6 آلاف دولار) ومع عملاء من منطقة الخليج عبر السوشيال ميديا.",me_p2:"أستخدم Photoshop وIllustrator وPremiere وCanva، وأدير الصفحات والحملات الإعلانية عبر Meta Business Suite. أقدّر البريف الواضح والخطط القابلة للقياس والتسليم في الموعد.",me_cap:"محمد أشرف · مصمم جرافيك ومحرر فيديو",
       status:"متاح للعمل الحر",
       h1:"تصميم جرافيك ومونتاج فيديو يمنح علامتك <em>حضورًا واضحًا.</em>",
       lead:"أنا محمد أشرف، مصمم جرافيك ومحرر فيديو، أعمل مع عملاء من مصر والخليج ومن حول العالم.",
@@ -1019,8 +1049,8 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.1
   /* ---------- paging: one scroll = exactly one page ---------- */
   var pagesEl = document.getElementById("pages"), secs = [].slice.call(pagesEl.children), N = secs.length, cur = 0, locked = false;
   var dots = [].slice.call(document.querySelectorAll("#dots a")), navL = [].slice.call(document.querySelectorAll(".nav-links a")), bar = document.getElementById("bar"), orbEl = document.getElementById("orb");
-  var ORB_D = [[.72,.5,1.15],[.2,.55,.8],[.74,.5,1.05],[.26,.5,1.05],[.74,.5,1.05],[.26,.5,1.05],[.5,.5,1.7],[.88,.88,1.1]];
-  var ORB_M = [[.5,.62,1.2],[.5,.7,.9],[.5,.3,1],[.5,.3,1],[.5,.3,1],[.5,.3,1],[.5,.5,1.6],[.5,.9,1.1]];
+  var ORB_D = [[.72,.5,1.15],[.2,.55,.8],[.74,.5,1.05],[.26,.5,1.05],[.74,.5,1.05],[.26,.5,1.05],[.5,.5,1.7],[.2,.5,1.05],[.88,.88,1.1]];
+  var ORB_M = [[.5,.62,1.2],[.5,.7,.9],[.5,.3,1],[.5,.3,1],[.5,.3,1],[.5,.3,1],[.5,.5,1.6],[.5,.3,1.1],[.5,.9,1.1]];
   function placeOrb(){
     var s = orbEl.offsetWidth, f = (innerWidth < 900 ? ORB_M : ORB_D)[cur], rtl = root.dir === "rtl";
     var x = (rtl ? 1 - f[0] : f[0]) * innerWidth - s / 2, y = f[1] * innerHeight - s / 2;
